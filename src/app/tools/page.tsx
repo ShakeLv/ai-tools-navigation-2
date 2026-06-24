@@ -98,6 +98,16 @@ const tools = [
     category: "Code Generation",
     icon: "mdi:code-tags",
   },
+
+  // Productivity
+  {
+    name: "Remio",
+    description:
+      "Local-first AI memory and personal knowledge base for retrieving context from files, webpages, recordings, emails, messages, images, and notes.",
+    url: "https://remio.ai/",
+    category: "Productivity",
+    icon: "mdi:brain",
+  },
 ];
 
 // 页面渲染
@@ -105,7 +115,7 @@ export default function ToolsPage() {
   return (
     <main style={mainStyle}>
       <h1>AI Tools Directory</h1>
-      {["Text Generation", "Image Generation", "Video Generation", "Audio Generation", "Code Generation"].map(
+      {["Text Generation", "Image Generation", "Video Generation", "Audio Generation", "Code Generation", "Productivity"].map(
         (category) => (
           <section key={category}>
             <h2>{category}</h2>
